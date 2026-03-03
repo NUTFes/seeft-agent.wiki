@@ -5,7 +5,7 @@ Welcome to the seeft-agent wiki!
 - []()
 
 ## 使用技術についてのwiki
-- [AI Agentsフレームワークについて]()
+- [AI Agentsフレームワークについて](https://github.com/NUTFes/seeft-agent/wiki/AI-Agents%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [Langfuseについて]()
 - [エージェント設計について]()
 - [シフト生成アルゴリズムについて]()
