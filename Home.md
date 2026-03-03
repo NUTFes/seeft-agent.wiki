@@ -8,7 +8,7 @@ Welcome to the seeft-agent wiki!
 - [AI Agentsフレームワークについて](https://github.com/NUTFes/seeft-agent/wiki/AI-Agents%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [Langfuseについて](https://github.com/NUTFes/seeft-agent/wiki/Langfuse%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [エージェント設計について](https://github.com/NUTFes/seeft-agent/wiki/%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E8%A8%AD%E8%A8%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-- [シフト生成アルゴリズムについて]()
+- [シフト生成アルゴリズムについて](https://github.com/NUTFes/seeft-agent/wiki/%E3%82%B7%E3%83%95%E3%83%88%E7%94%9F%E6%88%90%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [ダミーデータ・テストデータについて]()
 - [想定検証の流れ]()
 - []()
